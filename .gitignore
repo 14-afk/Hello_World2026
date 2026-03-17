@@ -1,0 +1,9 @@
+# Credentials & Secrets
+AWS.txt
+*.pem
+*.key
+.env
+
+# OS Metadata
+.DS_Store
+Thumbs.db

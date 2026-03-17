@@ -1,0 +1,5 @@
+
+IP: 13.125.3.231
+User ID : bitnami
+SSHkey: "C:\Users\notebiz004\Desktop\LightsailDefaultKey-ap-northeast-2.pem"
+DB Password: ECI@6ke0FeQc
